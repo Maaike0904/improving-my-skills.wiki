@@ -1,3 +1,3 @@
-* [We ❤️ Web - playful Figma]
+* [We ❤️ Web - playful Figma](https://github.com/Maaike0904/we-love-web/wiki/We-%E2%99%A5-Web---Playful-Figma-workshop-door-Wes-Oudshoorn)
 * Youtube tutorial - ...
 * [We ❤️  web - Browserdiversiteit](https://github.com/Maaike0904/we-love-web/wiki/We-%E2%99%A5-Web---Browserdiversiteit)
