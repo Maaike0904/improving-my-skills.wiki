@@ -14,7 +14,7 @@ Bij tekst:
 <br>Enter als je op het frame klikt -> alle onderdelen los van elkaar kunnen bekijken en apart stijlen (dieper ingaan op je frame opstelling)
 <br>Shift Enter -> Weer omhoog gaan in je lagen binnen je frame
 
-<br>Plugins -> find more blabla -> iconify
+<br>Plugins -> find more.. -> iconify
 
 <br><img width="230" alt="Scherm­afbeelding 2023-02-09 om 11 28 48" src="https://user-images.githubusercontent.com/112861144/217787195-0d26e837-e977-4001-8597-6b2c5a56d351.png">
 <br> Je kunt hier bepalen welke richting de elementen staan
