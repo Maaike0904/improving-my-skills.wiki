@@ -23,3 +23,5 @@ Bij tekst:
 <br>Frame weer normaal (passend): Frame -> Breedte en hoogte op Hug content zetten
 
 Kleuren toevoegen: Bij fill op de 4 puntjes klikken en daarna op het plusje, en een naam geven
+
+🌐 [Live link](https://www.figma.com/file/2yT222iqao9DlVJ3v8Okax/Untitled?node-id=0%3A1&t=EUcXrjQbMTyCFCBc-1) naar het Figma bestand die we tijdens de workshop hebben gemaakt.
