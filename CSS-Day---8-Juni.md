@@ -7,11 +7,13 @@
 * Heydon Pickering
 * Sophie Koonin
 
-# Host
+# Host 🎤
 * Adam Argyle
 <img width="194" alt="Scherm­afbeelding 2023-06-19 om 15 22 42" src="https://github.com/Maaike0904/we-love-web/assets/112861144/d63a06dd-baca-40bf-8e4e-ff48f2f6be4a">
 
-## Una Kravets
+***
+
+## First speaker: Una Kravets
 <img width="197" alt="Scherm­afbeelding 2023-06-19 om 14 55 42" src="https://github.com/Maaike0904/we-love-web/assets/112861144/4fc89fda-8a50-458d-aba1-4ffdbd5ef8d6">
 
 ### Photo's from Una's presentation 📷
