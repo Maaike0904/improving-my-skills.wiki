@@ -1,3 +1,5 @@
+Weekly Frontend Focus is een wekelijks overzicht van het beste front-end nieuws, artikelen en tutorials. HTML, CSS, WebGL, Canvas, browsertechnologie en meer. Hieronder zijn veel nieuwtjes te leze die ik interessant vond en uit de mails heb gehaald. Alle nieuwtjes zijn ingedeeld op datum van de mail.
+
 ## 26/04/2023
 * [CSS Blend Modes](https://frontendfoc.us/link/138759/567b95a645) — Een kijk op wat CSS Blend Modes zijn en hoe je deze kunt gebruiken met de eigenschappen background-blend-mode en mix-blend-mode. Veel code en geweldige interactieve voorbeelden. Het beste is dat alle grote browsers deze functie ondersteunen. [All major browsers support this feature.](https://frontendfoc.us/link/138828/567b95a645)
 
