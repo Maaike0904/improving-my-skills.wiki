@@ -13,9 +13,6 @@
 
 ***
 
-## Patrick Brosset
-<img width="197" alt="Scherm­afbeelding 2023-06-19 om 14 57 15" src="https://github.com/Maaike0904/we-love-web/assets/112861144/416834c4-ba15-48cc-a534-e4c5811036d4">
-
 ## Heydon Pickering
 <img width="214" alt="Scherm­afbeelding 2023-06-19 om 14 57 50" src="https://github.com/Maaike0904/we-love-web/assets/112861144/775dfb60-db5c-40f3-b8c7-737c862cf8d1">
 
