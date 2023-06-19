@@ -17,3 +17,71 @@
 ![20230609_113404](https://github.com/Maaike0904/we-love-web/assets/112861144/d54c80e6-abf7-4136-8c9b-10df002a517e)
 ![20230609_113844](https://github.com/Maaike0904/we-love-web/assets/112861144/22d8b053-6fb4-49e2-b1d2-a759e4ccee42)
 ![20230609_113913](https://github.com/Maaike0904/we-love-web/assets/112861144/67412689-63a0-46a1-b862-d62c206d423f)
+
+### Notes from Umar's presentation
+:host element (schild van schildpad)
+:has
+
+UMAR HANSA
+Snippets
+
+Cmnd shift + p in vs code
+
+Rmedia makkelijk zoeken
+
+AI - convert these to logical css properties
+Convert these to more semantic css values
+
+Bloop.ai > my submit button looks boring
+Je krijgt een lijst met nieuwe css
+
+Github copilot chat
+
+Copilot > zet automatisch de waardes erin
+
+Copilot voice
+AI tools Summary
+
+Sticky scroll command shift p in vs code
+Expand region plugin command + '  en shift + command
+Live preview plugin opent in de editor
+
+GhostText editor communiseert met browser over wat coor css je schrijft je kan in d ebrowser schrijven en veranderd gelijk in je code
+
+Jump to destination
+Met Jumpy  
+
+DevTools umaar.com/dev-tips
+
+Sync css pane
+Comand shift p in de devtools
+Kan je veranderingen terughalen
+Browser > inspect > Sources > Local overrides 
+
+Filesystem
+Souces panel > filesystem > past dingen gelijk aan in je vs code bestand
+
+Keyboard workflow kun je makkelijk en snel dingen selecteren / aanklikken maar dan met je toetsenbord
+
+Css performance tooling
+Css coverage with css overview
+Start CSS coverage in javascript
+En stop css coverage in javascript 
+
+Lighthouse
+Kun je runnen in je terminal (foto)
+
+Lighthouse dashboard
+CI server npx lhci server free hosting in fly.io + supahbase
+Lhci 
+
+Visual testing
+Gebroken images
+
+Playwright DIY
+
+Applitools is ook een free trial van
+
+Visual testing tips
+
+Documentation gpt voor documentatie
