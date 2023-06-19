@@ -115,8 +115,6 @@
 ### Photo's from Sophie's presentation 📷
 ![20230608_171942](https://github.com/Maaike0904/we-love-web/assets/112861144/eb1bb28d-9490-4f0a-93c3-b15fb0623032)
 ![20230608_174257](https://github.com/Maaike0904/we-love-web/assets/112861144/6d147a61-457f-4b0a-9885-f4e2aa3f72ca)
-![20230609_095321](https://github.com/Maaike0904/we-love-web/assets/112861144/6232dfaf-9972-4525-95b6-b4e330efc64b)
-![20230609_095454](https://github.com/Maaike0904/we-love-web/assets/112861144/ee68919c-d2c7-4867-b802-0d89492a3078)
 
 ### Notes from Sophie's presentation 📄
 * Inspo eigen website: verschillende themas van bijv 00's 90's 80's met een knop die je kan aanklikken veranderd het thema
