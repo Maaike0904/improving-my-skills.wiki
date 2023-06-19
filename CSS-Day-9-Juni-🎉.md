@@ -14,15 +14,6 @@
 ***
 
 
-## Bramus Van Damme
-<img width="195" alt="Scherm­afbeelding 2023-06-19 om 15 32 55" src="https://github.com/Maaike0904/we-love-web/assets/112861144/e5d5a8d9-5ea4-4670-bcf3-1da110690060">
-
-
-### Photo's from Bramus' presentation 📷
-
-### Note from Bramus' presentation 📄
-* Undo elements met styling met all: inherit;
-
 ## Manuel Matuzović
 <img width="197" alt="Scherm­afbeelding 2023-06-19 om 15 33 57" src="https://github.com/Maaike0904/we-love-web/assets/112861144/dad675d0-9661-404f-a5ef-115c13eede6c">
 
