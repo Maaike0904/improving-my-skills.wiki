@@ -10,14 +10,3 @@
 # Host 🎤
 * Michelle Barker
 <img width="195" alt="Scherm­afbeelding 2023-06-19 om 15 27 58" src="https://github.com/Maaike0904/we-love-web/assets/112861144/cf48b928-3430-412a-b7d4-0487163626c3">
-
-***
-
-
-## Manuel Matuzović
-<img width="197" alt="Scherm­afbeelding 2023-06-19 om 15 33 57" src="https://github.com/Maaike0904/we-love-web/assets/112861144/dad675d0-9661-404f-a5ef-115c13eede6c">
-
-### Photo's from Manuel's presentation 📷
-
-### Notes from Manuel's presentation 📄
-* 
