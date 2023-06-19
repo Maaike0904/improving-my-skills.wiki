@@ -26,4 +26,26 @@
 
 
 ### Notes from Stephanie's presentation 📄
-* 
+Css resets
+:focus-visible
+:target
+:focus
+
+Project architecture
+css nesting
+Cascade layering
+
+CSS nesting:
+& a 
+
+&::before
+&:hover
+
+@layer
+:has if the .. has this, do that
+:focus-within
+
+Gap: 5cqi;
+Font-size: clamp
+
+If you use a lot of containers where do you place it in your css document?
