@@ -3,4 +3,4 @@
 
 
 ### Notes from Jhey's presentation 📄
-* 
+* Waar z-index niet werkt, speel dan met backdrop of background
