@@ -4,4 +4,4 @@
 * [Pre-CSS Day]()
 * [CSS Day :tada: - 8 Juni](https://github.com/Maaike0904/we-love-web/wiki/CSS-Day---8-Juni-%F0%9F%8E%89)
 * [CSS Day :tada: - 9 Juni](https://github.com/Maaike0904/we-love-web/wiki/CSS-Day-9-Juni-%F0%9F%8E%89)
-* [Weekly Frontend Focus](https://github.com/Maaike0904/we-love-web/wiki/Weekly-Frontend-Focus)
+* [Weekly Frontend Focus 👀](https://github.com/Maaike0904/we-love-web/wiki/Weekly-Frontend-Focus)
