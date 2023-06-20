@@ -5,5 +5,5 @@
 * [CSS Day :tada: - 8 Juni](https://github.com/Maaike0904/we-love-web/wiki/CSS-Day---8-Juni-%F0%9F%8E%89)
 * [CSS Day :tada: - 9 Juni](https://github.com/Maaike0904/we-love-web/wiki/CSS-Day-9-Juni-%F0%9F%8E%89)
 * [Weekly Frontend Focus 👀](https://github.com/Maaike0904/we-love-web/wiki/Weekly-Frontend-Focus)
-* [Figma conferentie (online) 🎨 - 21 juni]()
-* [Figma conferentie (online) 🎨 - 22 juni]()
+* [Figma conferentie (online) 🎨 - 21 juni](https://github.com/Maaike0904/improving-my-skills/wiki/Figma-conferentie---21-juni-%F0%9F%8E%A8)
+* [Figma conferentie (online) 🎨 - 22 juni](https://github.com/Maaike0904/improving-my-skills/wiki/Figma-conferentie---22-juni-%F0%9F%8E%A8)
