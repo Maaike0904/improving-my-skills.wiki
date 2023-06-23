@@ -1,8 +1,8 @@
 ## Ai and the future of design
 ### Diagram team:
-Het diagram team kwam vertellen dat je Ai kunt gebruiken in combinatie met Figma om bijvoorbeeld een selectie aan button-hovers voor je te maken in Figma. Hier h
+Het diagram team kwam vertellen dat je Ai kunt gebruiken in combinatie met Figma om bijvoorbeeld een selectie aan button-hovers voor je te maken in Figma. Hier heb je de plugin API voor nodig. 
 <img width="1004" alt="Scherm­afbeelding 2023-06-22 om 18 41 44" src="https://github.com/Maaike0904/improving-my-skills/assets/112861144/fe8a26b1-4c84-4062-90a4-cdd83a2ef021">
-eb je de plugin API voor nodig. 
+
 
 ### Andrew
 Andrew kwam vertellen over de _**magician plug-in**_. Dit kun je gebruiken voor AI - UI Glyphs. Zo kun je bijvoorbeeld een glyph aanvragen voor een avocado.
